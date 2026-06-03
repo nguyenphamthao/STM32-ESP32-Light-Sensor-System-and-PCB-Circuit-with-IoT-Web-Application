@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=+3.3V Pin=R8-1
+Removed Pin From Net: NetName=ADC1 Pin=R8-2
+Removed Pin From Net: NetName=+3.3V Pin=R9-1
+Removed Pin From Net: NetName=ADC1 Pin=R9-2
+Removed Member From Class: ClassName=Sheet2 Member=R8
+Removed Member From Class: ClassName=Sheet2 Member=R9
+Added Component: Designator=VR1(PV36W201C01B00)
+Added Component: Designator=VR2(PV36W201C01B00)
+Added Pin To Net: NetName=ADC1 Pin=VR1-1
+Added Pin To Net: NetName=+3.3V Pin=VR1-2
+Added Pin To Net: NetName=+3.3V Pin=VR1-3
+Added Pin To Net: NetName=ADC1 Pin=VR2-1
+Added Pin To Net: NetName=+3.3V Pin=VR2-2
+Added Pin To Net: NetName=+3.3V Pin=VR2-3
+Added Member To Class: ClassName=Sheet2 Member=Component VR1 10k
+Added Member To Class: ClassName=Sheet2 Member=Component VR2 10k

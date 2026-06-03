@@ -1,0 +1,13 @@
+Change Component Designator: OldDesignator=Vit_oc? NewDesignator=Vit_oc1
+Change Component Designator: OldDesignator=Vit_oc? NewDesignator=Vit_oc2
+Change Component Designator: OldDesignator=Vit_oc? NewDesignator=Vit_oc3
+Added Component: Designator=C20(RESC2012N)
+Added Component: Designator=C21(RESC2012N)
+Added Pin To Net: NetName=GND Pin=C20-1
+Added Pin To Net: NetName=+12V Pin=C20-2
+Added Pin To Net: NetName=GND Pin=C21-1
+Added Pin To Net: NetName=+12V Pin=C21-2
+Added Member To Class: ClassName=Sheet2 Member=Component C20 104
+Added Member To Class: ClassName=Sheet2 Member=Component C21 104
+Added Member To Class: ClassName=Sheet1 Member=Component Vit_oc2 Vit_oc
+Added Member To Class: ClassName=Sheet1 Member=Component Vit_oc3 Vit_oc

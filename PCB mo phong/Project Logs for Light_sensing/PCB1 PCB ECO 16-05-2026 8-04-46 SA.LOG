@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=DK1 Pin=U3-13
+Removed Pin From Net: NetName=DK2 Pin=U3-14
+Added Pin To Net: NetName=DK1 Pin=U3-31
+Added Pin To Net: NetName=DK2 Pin=U3-32
+Added Member To Class: ClassName=Sheet1 Member=Component Vit_oc? Vit_oc
+Added Member To Class: ClassName=Sheet1 Member=Component Vit_oc? Vit_oc
